@@ -1,0 +1,6 @@
+out/
+examples/*/build/
+examples/*/third_party/
+examples/*/ibex_*.f
+__pycache__/
+.pytest_cache/
